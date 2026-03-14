@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dokumentasi | K-Economy Bot</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        flat: {
+                            bg: '#F4F7F6',
+                            text: '#2C3E50',
+                            text_light: '#7F8C8D',
+                            primary: '#4FA49A',    
+                            primary_hover: '#3D847B',
+                            card_blue: '#D6EAF8',  
+                            card_green: '#D1F2EB', 
+                            card_purple: '#E8DAEF',
+                            card_red: '#FADBD8',
+                            card_yellow: '#FCF3CF'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-flat-bg text-flat-text font-sans antialiased overflow-x-hidden selection:bg-flat-primary selection:text-white">
+
+    <nav class="container mx-auto px-6 py-5 flex justify-between items-center relative z-50 bg-flat-bg/80 backdrop-blur-md sticky top-0 border-b border-gray-200/50">
+        <a href="index.html" class="text-2xl font-extrabold flex items-center gap-2 text-flat-text hover:text-flat-primary transition">
+            <div class="w-10 h-10 bg-flat-card_blue rounded-full flex items-center justify-center text-xl shadow-sm border-2 border-white">
+                💰
+            </div>
+            K-Economy
+        </a>
+        <div class="space-x-8 hidden md:flex items-center font-semibold text-flat-text_light">
+            <a href="index.html" class="hover:text-flat-primary transition">Beranda</a>
+            <a href="#" class="text-flat-primary transition">Dokumentasi</a>
+            <a href="https://discord.com/oauth2/authorize?client_id=1476555027295506594&permissions=8&scope=bot+applications.commands" class="bg-flat-primary hover:bg-flat-primary_hover text-white px-6 py-2.5 rounded-full transition shadow-md flex items-center gap-2">
+                Invite Bot <i class="fa-brands fa-discord"></i>
+            </a>
+        </div>
+    </nav>
+
+    <header class="bg-white border-b border-gray-100 py-16">
+        <div class="container mx-auto px-6 max-w-5xl text-center md:text-left flex flex-col md:flex-row items-center justify-between gap-8">
+            <div>
+                <div class="inline-block bg-flat-card_purple text-purple-700 font-bold px-4 py-1.5 rounded-full text-sm mb-4 border border-white shadow-sm">
+                    📖 Panduan Lengkap
+                </div>
+                <h1 class="text-4xl md:text-5xl font-extrabold text-flat-text mb-4">Dokumentasi Resmi</h1>
+                <p class="text-lg text-flat-text_light max-w-xl">Pelajari seluruh perintah dan mekanik <i>hardcore</i> yang ada di K-Economy. Mulai dari merawat pet hingga gacha Eternal.</p>
+            </div>
+            <div class="text-8xl drop-shadow-sm">
+                📚
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6 py-16 max-w-5xl space-y-16">
+
+        <section>
+            <div class="flex items-center gap-4 mb-8">
+                <div class="w-12 h-12 bg-flat-card_green rounded-2xl flex items-center justify-center text-2xl text-green-600 shadow-sm">🐾</div>
+                <h2 class="text-3xl font-bold text-flat-text">Perintah Pet (Sistem Dasar)</h2>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-white p-6 rounded-[2rem] border-2 border-gray-100 shadow-sm hover:shadow-md hover:-translate-y-1 transition duration-300">
+                    <h3 class="text-xl font-bold text-flat-text mb-3">
+                        <code class="bg-flat-card_blue text-blue-700 px-3 py-1 rounded-xl text-sm border border-white shadow-sm">,pet</code>
+                        <span class="text-gray-400 text-sm mx-1">atau</span>
+                        <code class="bg-flat-card_blue text-blue-700 px-3 py-1 rounded-xl text-sm border border-white shadow-sm">,p</code>
+                    </h3>
+                    <p class="text-flat-text_light font-medium">Melihat status lengkap dari pet yang sedang aktif (Level, HP, Lapar, ATK, dan Equipment).</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-[2rem] border-2 border-gray-100 shadow-sm hover:shadow-md hover:-translate-y-1 transition duration-300">
+                    <h3 class="text-xl font-bold text-flat-text mb-3">
+                        <code class="bg-flat-card_blue text-blue-700 px-3 py-1 rounded-xl text-sm border border-white shadow-sm">,pet @user</code>
+                    </h3>
+                    <p class="text-flat-text_light font-medium">Kepo dengan pet temanmu? Gunakan perintah ini untuk melihat status pet aktif milik *player* lain (View Only).</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-[2rem] border-2 border-gray-100 shadow-sm hover:shadow-md hover:-translate-y-1 transition duration-300">
+                    <h3 class="text-xl font-bold text-flat-text mb-3">
+                        <code class="bg-flat-card_blue text-blue-700 px-3 py-1 rounded-xl text-sm border border-white shadow-sm">,pet list</code>
+                    </h3>
+                    <p class="text-flat-text_light font-medium">Melihat seluruh koleksi pet-mu. Dilengkapi dengan sistem halaman navigasi tombol yang rapi.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-[2rem] border-2 border-gray-100 shadow-sm hover:shadow-md hover:-translate-y-1 transition duration-300">
+                    <h3 class="text-xl font-bold text-flat-text mb-3">
+                        <code class="bg-flat-card_blue text-blue-700 px-3 py-1 rounded-xl text-sm border border-white shadow-sm">,pet select &lt;no&gt;</code>
+                    </h3>
+                    <p class="text-flat-text_light font-medium">Mengubah pet yang sedang aktif. Nomor disesuaikan dengan urutan di menu <i>pet list</i>.</p>
+                </div>
+
+                <div class="bg-flat-card_red p-6 rounded-[2rem] border-2 border-white shadow-sm md:col-span-2">
+                    <h3 class="text-xl font-bold text-red-700 mb-3 flex items-center gap-2">
+                        <code class="bg-white text-red-600 px-3 py-1 rounded-xl text-sm shadow-sm">,pet trash &lt;tier&gt;</code> 
+                        <span class="text-sm bg-red-600 text-white px-2 py-0.5 rounded-lg">NEW</span>
+                    </h3>
+                    <p class="text-red-900/80 font-medium"><strong>Mass Trash!</strong> Membuang seluruh pet dengan tier tertentu secara massal (contoh: <code class="font-bold">,pet trash normal</code>). Pet yang sedang aktif aman dari pembuangan.</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="flex items-center gap-4 mb-8">
+                <div class="w-12 h-12 bg-flat-card_red rounded-2xl flex items-center justify-center text-2xl text-red-600 shadow-sm">⚔️</div>
+                <h2 class="text-3xl font-bold text-flat-text">Mekanik "Hardcore Hunt"</h2>
+            </div>
+            
+            <div class="bg-white p-8 rounded-[3rem] border-2 border-gray-100 shadow-sm">
+                <h3 class="text-2xl font-bold text-flat-text mb-4">
+                    <code class="bg-flat-card_red text-red-600 px-4 py-2 rounded-2xl text-lg shadow-sm">,pet hunt</code>
+                </h3>
+                <p class="text-flat-text_light font-medium mb-8 text-lg">
+                    Ini bukan sistem <i>gacha</i> biasa. Mengirim pet ke hutan memiliki risiko tinggi. Pet bisa kelaparan, pingsan, hingga mengalami cedera parah jika gagal menangkap monster.
+                </p>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
+                    <div class="bg-flat-bg p-6 rounded-3xl border border-gray-200">
+                        <h4 class="font-bold text-flat-text mb-4 text-xl flex items-center gap-2">
+                            <span class="text-2xl">📉</span> Biaya & Risiko
+                        </h4>
+                        <ul class="space-y-3 text-flat-text_light font-medium">
+                            <li class="flex items-start"><i class="fa-solid fa-check text-green-500 mt-1 mr-3"></i> Setiap berburu menguras <strong>25 HP</strong> & <strong>30 Lapar</strong>.</li>
+                            <li class="flex items-start"><i class="fa-solid fa-check text-green-500 mt-1 mr-3"></i> Syarat berburu: HP > 50 dan Lapar > 40%.</li>
+                            <li class="flex items-start"><i class="fa-solid fa-triangle-exclamation text-red-500 mt-1 mr-3"></i> Gagal menangkap? Ada 15% peluang pet terkena <strong>Cedera Parah</strong> (-20 HP tambahan).</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bg-flat-bg p-6 rounded-3xl border border-gray-200">
+                        <h4 class="font-bold text-flat-text mb-4 text-xl flex items-center gap-2">
+                            <span class="text-2xl">🎲</span> Gacha Drop Rate
+                        </h4>
+                        <ul class="space-y-3 text-flat-text_light font-medium">
+                            <li class="flex items-center"><span class="w-3 h-3 rounded-full bg-blue-400 mr-3"></span> Rare: <strong>25%</strong></li>
+                            <li class="flex items-center"><span class="w-3 h-3 rounded-full bg-purple-400 mr-3"></span> Mythic: <strong>8%</strong></li>
+                            <li class="flex items-center"><span class="w-3 h-3 rounded-full bg-red-400 mr-3"></span> Legendary: <strong>2%</strong></li>
+                            <li class="flex items-center text-purple-600 font-bold"><span class="w-3 h-3 rounded-full bg-purple-600 mr-3 shadow-[0_0_10px_rgba(147,51,234,0.5)]"></span> ETERNAL: 0.001%</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="bg-flat-card_purple border-l-8 border-purple-500 p-6 rounded-3xl">
+                    <div class="flex items-start gap-4">
+                        <div class="text-3xl">✨</div>
+                        <div>
+                            <h5 class="text-purple-800 font-bold text-lg">HAK ISTIMEWA ETERNAL</h5>
+                            <p class="text-purple-900/70 font-medium mt-1">Jika kamu beruntung mendapatkan tier Eternal, bot akan memberikan <strong>Pengumuman Global</strong> di server! Pet Eternal memiliki "Aura Dominasi" yang memberikan <strong>100% Win Rate</strong> tanpa risiko cedera saat berburu.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="flex items-center gap-4 mb-8">
+                <div class="w-12 h-12 bg-flat-card_yellow rounded-2xl flex items-center justify-center text-2xl text-yellow-600 shadow-sm">🛡️</div>
+                <h2 class="text-3xl font-bold text-flat-text">Equipment & Item</h2>
+            </div>
+            
+            <div class="bg-white p-8 rounded-[3rem] border-2 border-gray-100 shadow-sm flex flex-col md:flex-row gap-8 items-center">
+                <div class="md:w-2/3">
+                    <p class="text-flat-text_light font-medium mb-6 text-lg">Pasang <i>equipment</i> ke pet-mu untuk mendapatkan tambahan <strong>ATK</strong>, <strong>Max HP</strong>, dan <strong>Efek Pasif</strong> (seperti diskon waktu <i>cooldown</i> berburu).</p>
+                    <ul class="space-y-4">
+                        <li class="flex flex-col sm:flex-row sm:items-center gap-2">
+                            <code class="bg-flat-card_yellow text-yellow-700 font-bold px-3 py-1.5 rounded-xl text-sm shadow-sm whitespace-nowrap">,pet equip &lt;nama&gt;</code>
+                            <span class="text-flat-text_light font-medium">Memasang item dari inventory ke pet aktif.</span>
+                        </li>
+                        <li class="flex flex-col sm:flex-row sm:items-center gap-2">
+                            <code class="bg-flat-card_yellow text-yellow-700 font-bold px-3 py-1.5 rounded-xl text-sm shadow-sm whitespace-nowrap">,pet unequip</code>
+                            <span class="text-flat-text_light font-medium">Melepas item dan mengembalikannya ke inventory.</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="md:w-1/3 flex justify-center text-8xl">
+                    🎒
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="flex items-center gap-4 mb-8">
+                <div class="w-12 h-12 bg-gray-200 rounded-2xl flex items-center justify-center text-2xl text-gray-600 shadow-sm">⚙️</div>
+                <h2 class="text-3xl font-bold text-flat-text">Perintah Admin</h2>
+            </div>
+            
+            <div class="bg-gray-100 p-8 rounded-[3rem] border-2 border-gray-200 shadow-inner">
+                <h3 class="text-xl font-bold text-gray-800 mb-2 flex items-center gap-3">
+                    <code class="bg-white text-gray-800 px-4 py-2 rounded-2xl text-lg shadow-sm border border-gray-200">,admindb</code>
+                    <span class="bg-gray-300 text-gray-700 text-xs px-2 py-1 rounded-lg uppercase tracking-wide">Owner Only</span>
+                </h3>
+                <p class="text-gray-600 font-medium mt-4 leading-relaxed">Membuka <strong>Panel UI interaktif</strong> di Discord untuk mengelola database SQLite. Admin dapat melihat tabel <code class="bg-white px-1.5 py-0.5 rounded shadow-sm text-sm">pets</code>, <code class="bg-white px-1.5 py-0.5 rounded shadow-sm text-sm">items</code>, dan <code class="bg-white px-1.5 py-0.5 rounded shadow-sm text-sm">consumables</code>. Khusus Owner, dapat langsung menambah (ADD), mengubah (EDIT), atau menghapus (DEL) data secara <i>realtime</i> dari dalam chat Discord.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-white border-t border-gray-200 py-10 mt-auto">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row justify-between items-center">
+            <div class="text-xl font-extrabold flex items-center gap-2 text-flat-text mb-4 md:mb-0">
+                💰 K-Economy
+            </div>
+            <div class="flex gap-6 text-flat-text_light font-medium">
+                <a href="index.html" class="hover:text-flat-primary transition">Beranda</a>
+                <a href="privacy.html" class="hover:text-flat-primary transition">Kebijakan Privasi</a>
+                <a href="tos.html" class="hover:text-flat-primary transition">Syarat & Ketentuan</a>
+            </div>
+        </div>
+        <div class="container mx-auto px-6 text-center mt-6 text-sm text-gray-400 font-medium">
+            &copy; 2026 K-Economy Bot | Made with love.❤️
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Syarat & Ketentuan | K-Economy Bot</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Poppins', 'sans-serif'] },
+                    colors: {
+                        flat: {
+                            bg: '#F4F7F6', text: '#2C3E50', text_light: '#7F8C8D',
+                            primary: '#4FA49A', primary_hover: '#3D847B',
+                            card_purple: '#E8DAEF', card_yellow: '#FCF3CF'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-flat-bg text-flat-text font-sans antialiased overflow-x-hidden selection:bg-flat-primary selection:text-white flex flex-col min-h-screen">
+
+    <nav class="container mx-auto px-6 py-5 flex justify-between items-center relative z-50 bg-flat-bg/80 backdrop-blur-md sticky top-0 border-b border-gray-200/50">
+        <a href="index.html" class="text-2xl font-extrabold flex items-center gap-2 text-flat-text hover:text-flat-primary transition">
+            <div class="w-10 h-10 bg-flat-card_purple rounded-full flex items-center justify-center text-xl shadow-sm border-2 border-white">💰</div>
+            K-Economy
+        </a>
+        <div class="space-x-8 hidden md:flex items-center font-semibold text-flat-text_light">
+            <a href="index.html" class="hover:text-flat-primary transition">Beranda</a>
+            <a href="docs.html" class="hover:text-flat-primary transition">Dokumentasi</a>
+            <a href="https://discord.com/oauth2/authorize?client_id=1476555027295506594&permissions=8&scope=bot+applications.commands" class="bg-flat-primary hover:bg-flat-primary_hover text-white px-6 py-2.5 rounded-full transition shadow-md flex items-center gap-2">
+                Invite Bot <i class="fa-brands fa-discord"></i>
+            </a>
+        </div>
+    </nav>
+
+    <header class="bg-white border-b border-gray-100 py-16">
+        <div class="container mx-auto px-6 max-w-4xl text-center">
+            <div class="inline-block bg-flat-card_purple text-purple-700 font-bold px-4 py-1.5 rounded-full text-sm mb-4 border border-white shadow-sm">
+                ⚖️ Aturan Main
+            </div>
+            <h1 class="text-4xl md:text-5xl font-extrabold text-flat-text mb-4">Syarat & Ketentuan</h1>
+            <p class="text-lg text-flat-text_light">Harap baca dengan teliti. Dengan mengundang dan menggunakan K-Economy, kamu setuju dengan aturan ini.</p>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6 py-16 max-w-4xl flex-grow">
+        <div class="bg-white p-8 md:p-12 rounded-[3rem] border-2 border-gray-100 shadow-sm space-y-8 text-flat-text_light font-medium leading-relaxed">
+            
+            <section>
+                <h2 class="text-2xl font-bold text-flat-text mb-4 flex items-center gap-3">
+                    <span class="bg-flat-card_purple w-10 h-10 flex items-center justify-center rounded-xl text-purple-600">1</span> Fair Play & Anti-Cheat
+                </h2>
+                <p>K-Economy dirancang sebagai pengalaman bermain yang adil. Penggunaan alat bantu seperti <strong>Macro, Auto-Clicker, atau script otomatis</strong> untuk melakukan *grinding* (seperti perintah kerja atau berburu) dilarang keras. Jika ketahuan, kami berhak melakukan <i>reset</i> seluruh hartamu tanpa peringatan.</p>
+            </section>
+
+            <section>
+                <h2 class="text-2xl font-bold text-flat-text mb-4 flex items-center gap-3">
+                    <span class="bg-flat-card_yellow w-10 h-10 flex items-center justify-center rounded-xl text-yellow-600">2</span> Eksploitasi Bug
+                </h2>
+                <p>Meskipun kami berusaha memberikan yang terbaik, <i>bug</i> atau celah sistem mungkin terjadi. Mengeksploitasi <i>bug</i> untuk menggandakan item, pet, atau koin adalah pelanggaran berat. Harap laporkan <i>bug</i> yang kamu temukan kepada *Developer*.</p>
+            </section>
+
+            <section>
+                <h2 class="text-2xl font-bold text-flat-text mb-4 flex items-center gap-3">
+                    <span class="bg-gray-200 w-10 h-10 flex items-center justify-center rounded-xl text-gray-600">3</span> Aset Virtual (No Real World Value)
+                </h2>
+                <p>Seluruh koin (K-Coin), Pet (termasuk tier Eternal), dan *Equipment* di dalam bot ini murni hanyalah <strong>data virtual untuk hiburan semata</strong>. Aset-aset ini tidak memiliki nilai uang di dunia nyata dan tidak bisa ditukar dengan uang sungguhan.</p>
+            </section>
+
+            <section>
+                <h2 class="text-2xl font-bold text-flat-text mb-4 flex items-center gap-3">
+                    <span class="bg-red-100 w-10 h-10 flex items-center justify-center rounded-xl text-red-600">4</span> Hak Developer
+                </h2>
+                <p>Tim Developer K-Economy berhak penuh untuk memblokir (<i>blacklist</i>) *user* atau server tertentu yang melanggar Syarat & Ketentuan Discord, menyebarkan spam bot, atau melakukan aktivitas berbahaya terhadap infrastruktur server kami.</p>
+            </section>
+
+        </div>
+    </main>
+
+    <footer class="bg-white border-t border-gray-200 py-10 mt-auto">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row justify-between items-center">
+            <div class="text-xl font-extrabold flex items-center gap-2 text-flat-text mb-4 md:mb-0">💰 K-Economy</div>
+            <div class="flex gap-6 text-flat-text_light font-medium">
+                <a href="index.html" class="hover:text-flat-primary transition">Beranda</a>
+                <a href="privacy.html" class="text-flat-primary transition">Kebijakan Privasi</a>
+                <a href="tos.html" class="text-flat-primary transition">Syarat & Ketentuan</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
