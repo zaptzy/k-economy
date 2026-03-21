@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="id" class="scroll-smooth">
 <head>
@@ -24,7 +25,8 @@
                             accent: '#F39C12',     // Orange Flat
                             card_blue: '#D6EAF8',  // Pastel Biru
                             card_green: '#D1F2EB', // Pastel Hijau
-                            card_purple: '#E8DAEF' // Pastel Ungu
+                            card_purple: '#E8DAEF', // Pastel Ungu
+                            card_brown: '#EDE0D4'   // Pastel Cokelat (Membership)
                         }
                     }
                 }
@@ -32,7 +34,6 @@
         }
     </script>
     <style>
-        /* Animasi mengambang untuk elemen hero */
         .float-anim {
             animation: float 5s ease-in-out infinite;
         }
@@ -40,6 +41,10 @@
             0% { transform: translateY(0px); }
             50% { transform: translateY(-15px); }
             100% { transform: translateY(0px); }
+        }
+        .premium-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
         }
     </style>
 </head>
@@ -54,9 +59,10 @@
         </a>
         <div class="space-x-8 hidden md:flex items-center font-semibold text-flat-text_light">
             <a href="#fitur" class="hover:text-flat-primary transition">Fitur</a>
+            <a href="#membership" class="hover:text-flat-primary transition">Membership</a>
             <a href="docs.html" class="hover:text-flat-primary transition">Dokumentasi</a>
-            <a href="#" class="bg-flat-primary hover:bg-flat-primary_hover text-white px-6 py-2.5 rounded-full transition shadow-md flex items-center gap-2">
-                Mulai Sekarang <i class="fa-solid fa-arrow-right text-sm"></i>
+            <a href="https://discord.gg/kpbr" class="bg-flat-primary hover:bg-flat-primary_hover text-white px-6 py-2.5 rounded-full transition shadow-md flex items-center gap-2">
+                Support Server <i class="fa-solid fa-headset text-sm"></i>
             </a>
         </div>
     </nav>
@@ -104,30 +110,78 @@
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
                 <div class="bg-flat-card_blue p-8 rounded-[2rem] hover:-translate-y-2 transition duration-300">
-                    <div class="w-16 h-16 bg-white rounded-2xl flex items-center justify-center text-3xl mb-6 shadow-sm text-blue-500">
-                        🪙
-                    </div>
+                    <div class="w-16 h-16 bg-white rounded-2xl flex items-center justify-center text-3xl mb-6 shadow-sm text-blue-500">🪙</div>
                     <h3 class="text-2xl font-bold text-flat-text mb-3">Ekonomi Dinamis</h3>
                     <p class="text-slate-600 font-medium">Kerja, berdagang, dan investasi. Kumpulkan kekayaan dan jadilah sultan nomor satu di servermu.</p>
                 </div>
 
                 <div class="bg-flat-card_green p-8 rounded-[2rem] hover:-translate-y-2 transition duration-300 mt-0 md:mt-8">
-                    <div class="w-16 h-16 bg-white rounded-2xl flex items-center justify-center text-3xl mb-6 shadow-sm text-green-500">
-                        🐾
-                    </div>
+                    <div class="w-16 h-16 bg-white rounded-2xl flex items-center justify-center text-3xl mb-6 shadow-sm text-green-500">🐾</div>
                     <h3 class="text-2xl font-bold text-flat-text mb-3">Koleksi Pet RPG</h3>
                     <p class="text-slate-600 font-medium">Tangkap monster liar, beri makan, pasang <i>equipment</i>, dan latih mereka menjadi yang terkuat di arena.</p>
                 </div>
 
                 <div class="bg-flat-card_purple p-8 rounded-[2rem] hover:-translate-y-2 transition duration-300">
-                    <div class="w-16 h-16 bg-white rounded-2xl flex items-center justify-center text-3xl mb-6 shadow-sm text-purple-500">
-                        ✨
-                    </div>
+                    <div class="w-16 h-16 bg-white rounded-2xl flex items-center justify-center text-3xl mb-6 shadow-sm text-purple-500">✨</div>
                     <h3 class="text-2xl font-bold text-flat-text mb-3">Tier Eternal Mitos</h3>
                     <p class="text-slate-600 font-medium">Terdapat tier super rahasia dengan tingkat kesulitan gila (0.001%). Berani mencoba keberuntunganmu?</p>
                 </div>
             </div>
         </div>
+    </section>
+
+    <section id="membership" class="bg-white py-24 border-t border-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-extrabold text-flat-text mb-4">Membership Privilege</h2>
+                <p class="text-flat-text_light max-w-2xl mx-auto text-lg">Dukung kami dan nikmati hak istimewa eksklusif untuk mempercepat progres ekonomi Anda.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 max-w-7xl mx-auto">
+                <div class="bg-flat-card_brown p-8 rounded-[2.5rem] premium-hover transition duration-300 border-2 border-white shadow-sm flex flex-col items-center text-center">
+                    <span class="text-4xl mb-4">🟤</span>
+                    <h3 class="text-xl font-bold text-flat-text mb-4">Brown</h3>
+                    <ul class="text-sm space-y-3 font-semibold text-flat-text_light mb-6">
+                        <li>1.1x Coin & EXP Multiplier</li>
+                        <li>5% Cooldown Reduction</li>
+                        <li>5% Training Subsidy</li>
+                    </ul>
+                </div>
+
+                <div class="bg-gray-200 p-8 rounded-[2.5rem] premium-hover transition duration-300 border-2 border-white shadow-sm flex flex-col items-center text-center">
+                    <span class="text-4xl mb-4">⚪</span>
+                    <h3 class="text-xl font-bold text-flat-text mb-4">Silver</h3>
+                    <ul class="text-sm space-y-3 font-semibold text-flat-text_light mb-6">
+                        <li>1.25x Coin & EXP Multiplier</li>
+                        <li>15% Cooldown Reduction</li>
+                        <li>10% Training Subsidy</li>
+                    </ul>
+                </div>
+
+                <div class="bg-amber-100 p-8 rounded-[2.5rem] premium-hover transition duration-300 border-2 border-amber-200 shadow-md flex flex-col items-center text-center scale-105 z-10">
+                    <span class="text-4xl mb-4">🟡</span>
+                    <h3 class="text-xl font-bold text-flat-text mb-4">Gold</h3>
+                    <ul class="text-sm space-y-3 font-semibold text-flat-text_light mb-6">
+                        <li>1.5x Coin & EXP Multiplier</li>
+                        <li>30% Cooldown Reduction</li>
+                        <li>20% Training Subsidy</li>
+                        <li>+5% Gacha Luck Boost</li>
+                    </ul>
+                </div>
+
+                <div class="bg-cyan-50 p-8 rounded-[2.5rem] premium-hover transition duration-300 border-2 border-cyan-100 shadow-lg flex flex-col items-center text-center">
+                    <span class="text-4xl mb-4">💎</span>
+                    <h3 class="text-xl font-bold text-flat-text mb-4">Diamond</h3>
+                    <ul class="text-sm space-y-3 font-semibold text-flat-text_light mb-6">
+                        <li>2.0x Coin & EXP Multiplier</li>
+                        <li>50% Cooldown Reduction</li>
+                        <li>30% Training Subsidy</li>
+                        <li>50% Injury Protection</li>
+                        <li>Elite Visual Profile</li>
+                    </ul>
+                </div>
+            </div>
+                    </div>
     </section>
 
     <section class="bg-flat-bg py-20">
