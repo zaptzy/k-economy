@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="id" class="scroll-smooth">
 <head>
@@ -7,7 +6,7 @@
     <title>K-Economy | Bot Discord Ekonomi & RPG Pet</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <script>
         tailwind.config = {
             theme: {
@@ -26,7 +25,7 @@
                             card_blue: '#D6EAF8',  // Pastel Biru
                             card_green: '#D1F2EB', // Pastel Hijau
                             card_purple: '#E8DAEF', // Pastel Ungu
-                            card_brown: '#EDE0D4'   // Pastel Cokelat (Membership)
+                            card_brown: '#EDE0D4'   // Pastel Cokelat
                         }
                     }
                 }
@@ -44,7 +43,7 @@
         }
         .premium-hover:hover {
             transform: translateY(-8px);
-            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+            box-shadow: 0 15px 30px -5px rgba(0, 0, 0, 0.1);
         }
     </style>
 </head>
@@ -69,19 +68,19 @@
 
     <header class="container mx-auto px-6 pt-16 pb-24 flex flex-col-reverse md:flex-row items-center gap-12">
         <div class="md:w-1/2 text-center md:text-left z-10">
-            <div class="inline-block bg-flat-card_green text-flat-primary font-bold px-4 py-1.5 rounded-full text-sm mb-6 border border-white shadow-sm">
+            <div class="animate-pulse inline-block bg-flat-card_green text-flat-primary font-bold px-4 py-1.5 rounded-full text-sm mb-6 border border-white shadow-sm">
                 🎉 Bot Discord V2 Kini Live!
             </div>
             <h1 class="text-5xl md:text-6xl font-extrabold leading-tight mb-6 text-flat-text">
                 Bangun Kekayaan, <br>
                 <span class="text-flat-primary">Koleksi Pet Legendaris!</span>
             </h1>
-            <p class="text-lg text-flat-text_light mb-8 max-w-lg mx-auto md:mx-0">
-                K-Economy adalah bot Discord multi-fitur yang membawa sistem ekonomi dinamis dan simulasi koleksi monster <i>hardcore</i> langsung ke dalam servermu.
+            <p class="text-lg text-flat-text_light mb-8 max-w-lg mx-auto md:mx-0 font-medium">
+                K-Economy adalah bot Discord multi-fitur yang membawa sistem ekonomi dinamis, pasar global, dan simulasi RPG monster <i>hardcore</i> langsung ke dalam servermu.
             </p>
             <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
                 <a href="https://discord.com/oauth2/authorize?client_id=1476555027295506594&permissions=8&scope=bot+applications.commands" class="bg-flat-primary hover:bg-flat-primary_hover text-white px-8 py-4 rounded-2xl font-bold text-lg transition transform hover:-translate-y-1 shadow-lg flex items-center justify-center">
-                    <i class="fa-brands fa-discord mr-2 text-xl"></i> Tambahkan ke Server
+                    <i class="fa-brands fa-discord mr-2 text-xl"></i> Undang Bot
                 </a>
                 <a href="docs.html" class="bg-white hover:bg-gray-50 text-flat-text px-8 py-4 rounded-2xl font-bold text-lg transition border-2 border-gray-200 flex items-center justify-center">
                     📖 Pelajari Sistem
@@ -96,102 +95,105 @@
                 <div class="absolute top-20 left-4 bg-flat-card_purple w-24 h-24 rounded-2xl -rotate-12 flex items-center justify-center text-4xl shadow-sm border-4 border-white z-20">💰</div>
                 <div class="absolute bottom-24 right-4 bg-white w-20 h-20 rounded-full flex items-center justify-center text-3xl shadow-sm border-4 border-gray-100 z-20">⚔️</div>
                 
-                <div class="absolute inset-0 bg-flat-primary opacity-10 rounded-full blur-3xl z-0"></div>
+                <div class="absolute inset-0 bg-flat-primary opacity-20 rounded-full blur-3xl z-0"></div>
             </div>
         </div>
     </header>
 
-    <section id="fitur" class="bg-white py-24 rounded-t-[3rem] shadow-sm border-t border-gray-100">
+    <section id="fitur" class="bg-white py-24 rounded-t-[3rem] shadow-sm border-t border-gray-100 relative z-20">
         <div class="container mx-auto px-6">
             <div class="text-center mb-16">
                 <h2 class="text-4xl font-extrabold text-flat-text mb-4">Fitur Unggulan</h2>
-                <p class="text-flat-text_light max-w-2xl mx-auto text-lg">Sistem kompleks yang dirancang agar <i>player</i> tidak cepat bosan. Dari <i>grinding</i> koin hingga <i>gacha</i> pet super langka.</p>
+                <p class="text-flat-text_light max-w-2xl mx-auto text-lg font-medium">Sistem kompleks yang dirancang agar <i>player</i> tidak cepat bosan. Dari <i>grinding</i> koin, merampok bank, hingga <i>gacha</i> pet super langka.</p>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
                 <div class="bg-flat-card_blue p-8 rounded-[2rem] hover:-translate-y-2 transition duration-300">
                     <div class="w-16 h-16 bg-white rounded-2xl flex items-center justify-center text-3xl mb-6 shadow-sm text-blue-500">🪙</div>
                     <h3 class="text-2xl font-bold text-flat-text mb-3">Ekonomi Dinamis</h3>
-                    <p class="text-slate-600 font-medium">Kerja, berdagang, dan investasi. Kumpulkan kekayaan dan jadilah sultan nomor satu di servermu.</p>
+                    <p class="text-slate-600 font-medium">Kerja, berdagang di <i>Global Market</i>, merampok, atau berjudi di kasino. Kumpulkan kekayaan dan jadilah sultan server!</p>
                 </div>
 
-                <div class="bg-flat-card_green p-8 rounded-[2rem] hover:-translate-y-2 transition duration-300 mt-0 md:mt-8">
+                <div class="bg-flat-card_green p-8 rounded-[2rem] hover:-translate-y-2 transition duration-300 md:translate-y-8">
                     <div class="w-16 h-16 bg-white rounded-2xl flex items-center justify-center text-3xl mb-6 shadow-sm text-green-500">🐾</div>
                     <h3 class="text-2xl font-bold text-flat-text mb-3">Koleksi Pet RPG</h3>
-                    <p class="text-slate-600 font-medium">Tangkap monster liar, beri makan, pasang <i>equipment</i>, dan latih mereka menjadi yang terkuat di arena.</p>
+                    <p class="text-slate-600 font-medium">Tangkap monster liar, beri makan, pasang <i>equipment</i> yang kuat, dan latih fisik mereka menjadi petarung absolut.</p>
                 </div>
 
                 <div class="bg-flat-card_purple p-8 rounded-[2rem] hover:-translate-y-2 transition duration-300">
                     <div class="w-16 h-16 bg-white rounded-2xl flex items-center justify-center text-3xl mb-6 shadow-sm text-purple-500">✨</div>
-                    <h3 class="text-2xl font-bold text-flat-text mb-3">Tier Eternal Mitos</h3>
-                    <p class="text-slate-600 font-medium">Terdapat tier super rahasia dengan tingkat kesulitan gila (0.001%). Berani mencoba keberuntunganmu?</p>
+                    <h3 class="text-2xl font-bold text-flat-text mb-3">Tier Kosmik Rahasia</h3>
+                    <p class="text-slate-600 font-medium">Terdapat tier *Eternal* & *Demigod* dengan tingkat *drop rate* ekstrem (0.001%). Temukan dan korbankan mereka dalam ritual rahasia.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <section id="membership" class="bg-white py-24 border-t border-gray-50">
+    <section id="membership" class="bg-flat-bg py-24 border-t border-gray-200">
         <div class="container mx-auto px-6">
             <div class="text-center mb-16">
                 <h2 class="text-4xl font-extrabold text-flat-text mb-4">Membership Privilege</h2>
-                <p class="text-flat-text_light max-w-2xl mx-auto text-lg">Dukung kami dan nikmati hak istimewa eksklusif untuk mempercepat progres ekonomi Anda.</p>
+                <p class="text-flat-text_light max-w-2xl mx-auto text-lg font-medium">Dukung <i>developer</i> dan nikmati hak istimewa eksklusif untuk mendominasi ekonomi bot dengan lebih cepat.</p>
             </div>
 
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-7xl mx-auto items-center">
+                
                 <div class="bg-flat-card_brown p-8 rounded-[2.5rem] premium-hover transition duration-300 border-2 border-white shadow-sm flex flex-col items-center text-center">
                     <span class="text-4xl mb-4">🟤</span>
                     <h3 class="text-xl font-bold text-flat-text mb-4">Brown</h3>
                     <ul class="text-sm space-y-3 font-semibold text-flat-text_light mb-6">
-                        <li>1.1x Coin & EXP Multiplier</li>
-                        <li>5% Cooldown Reduction</li>
-                        <li>5% Training Subsidy</li>
+                        <li><i class="fa-solid fa-bolt text-amber-500 mr-2"></i>1.1x Reward Boost</li>
+                        <li><i class="fa-solid fa-clock text-amber-500 mr-2"></i>5% Faster Cooldown</li>
+                        <li><i class="fa-solid fa-shield text-amber-500 mr-2"></i>5% Stamina Save</li>
                     </ul>
                 </div>
 
-                <div class="bg-gray-200 p-8 rounded-[2.5rem] premium-hover transition duration-300 border-2 border-white shadow-sm flex flex-col items-center text-center">
+                <div class="bg-gray-100 p-8 rounded-[2.5rem] premium-hover transition duration-300 border-2 border-white shadow-sm flex flex-col items-center text-center">
                     <span class="text-4xl mb-4">⚪</span>
                     <h3 class="text-xl font-bold text-flat-text mb-4">Silver</h3>
                     <ul class="text-sm space-y-3 font-semibold text-flat-text_light mb-6">
-                        <li>1.25x Coin & EXP Multiplier</li>
-                        <li>15% Cooldown Reduction</li>
-                        <li>10% Training Subsidy</li>
+                        <li><i class="fa-solid fa-bolt text-gray-400 mr-2"></i>1.25x Reward Boost</li>
+                        <li><i class="fa-solid fa-clock text-gray-400 mr-2"></i>15% Faster Cooldown</li>
+                        <li><i class="fa-solid fa-shield text-gray-400 mr-2"></i>10% Stamina Save</li>
                     </ul>
                 </div>
 
-                <div class="bg-amber-100 p-8 rounded-[2.5rem] premium-hover transition duration-300 border-2 border-amber-200 shadow-md flex flex-col items-center text-center scale-105 z-10">
+                <div class="bg-amber-100 p-8 rounded-[2.5rem] premium-hover transition duration-300 border-2 border-amber-200 shadow-md flex flex-col items-center text-center">
                     <span class="text-4xl mb-4">🟡</span>
                     <h3 class="text-xl font-bold text-flat-text mb-4">Gold</h3>
                     <ul class="text-sm space-y-3 font-semibold text-flat-text_light mb-6">
-                        <li>1.5x Coin & EXP Multiplier</li>
-                        <li>30% Cooldown Reduction</li>
-                        <li>20% Training Subsidy</li>
-                        <li>+5% Gacha Luck Boost</li>
+                        <li><i class="fa-solid fa-bolt text-amber-600 mr-2"></i>1.5x Reward Boost</li>
+                        <li><i class="fa-solid fa-clock text-amber-600 mr-2"></i>30% Faster Cooldown</li>
+                        <li><i class="fa-solid fa-shield text-amber-600 mr-2"></i>20% Stamina Save</li>
                     </ul>
                 </div>
 
-                <div class="bg-cyan-50 p-8 rounded-[2.5rem] premium-hover transition duration-300 border-2 border-cyan-100 shadow-lg flex flex-col items-center text-center">
-                    <span class="text-4xl mb-4">💎</span>
-                    <h3 class="text-xl font-bold text-flat-text mb-4">Diamond</h3>
-                    <ul class="text-sm space-y-3 font-semibold text-flat-text_light mb-6">
-                        <li>2.0x Coin & EXP Multiplier</li>
-                        <li>50% Cooldown Reduction</li>
-                        <li>30% Training Subsidy</li>
-                        <li>50% Injury Protection</li>
-                        <li>Elite Visual Profile</li>
+                <div class="bg-gradient-to-br from-cyan-50 to-blue-100 p-8 rounded-[2.5rem] transition duration-300 border-4 border-cyan-300 shadow-2xl shadow-cyan-200/50 flex flex-col items-center text-center transform scale-105 z-10 relative">
+                    <div class="absolute -top-4 bg-cyan-500 text-white text-xs font-bold px-4 py-1.5 rounded-full shadow-md">
+                        👑 ULTIMATE
+                    </div>
+                    <span class="text-4xl mb-4 mt-2">💎</span>
+                    <h3 class="text-xl font-bold text-cyan-800 mb-4">Diamond</h3>
+                    <ul class="text-sm space-y-3 font-bold text-cyan-900/70 mb-6">
+                        <li><i class="fa-solid fa-bolt text-cyan-500 mr-2"></i>2.0x Reward Boost</li>
+                        <li><i class="fa-solid fa-clock text-cyan-500 mr-2"></i>50% Faster Cooldown</li>
+                        <li><i class="fa-solid fa-shield text-cyan-500 mr-2"></i>30% Stamina Save</li>
+                        <li><i class="fa-solid fa-star text-cyan-500 mr-2"></i>Profil VIP Eksklusif</li>
                     </ul>
                 </div>
+
             </div>
-                    </div>
+        </div>
     </section>
 
-    <section class="bg-flat-bg py-20">
+    <section class="bg-white py-20 border-t border-gray-100">
         <div class="container mx-auto px-6 max-w-5xl">
             <div class="bg-flat-primary rounded-[3rem] p-10 md:p-16 text-center shadow-xl relative overflow-hidden">
                 <div class="absolute top-0 right-0 w-64 h-64 bg-white opacity-10 rounded-full translate-x-1/3 -translate-y-1/3"></div>
                 <div class="absolute bottom-0 left-0 w-40 h-40 bg-white opacity-10 rounded-full -translate-x-1/3 translate-y-1/3"></div>
                 
                 <h2 class="text-3xl md:text-5xl font-extrabold text-white mb-6 relative z-10">Siap Membangun Kerajaanmu?</h2>
-                <p class="text-white/80 text-lg mb-10 max-w-2xl mx-auto relative z-10">Gabung dengan ribuan server lainnya dan mulai petualangan mengumpulkan monster legendaris sekarang juga.</p>
+                <p class="text-white/80 text-lg mb-10 max-w-2xl mx-auto relative z-10 font-medium">Gabung dengan ribuan server lainnya dan mulai petualangan mengumpulkan monster legendaris sekarang juga.</p>
                 
                 <div class="flex flex-col sm:flex-row gap-4 justify-center relative z-10">
                     <a href="https://discord.com/oauth2/authorize?client_id=1476555027295506594&permissions=8&scope=bot+applications.commands" class="bg-white text-flat-primary px-8 py-3.5 rounded-2xl font-bold text-lg hover:bg-gray-50 transition shadow-md">
@@ -205,19 +207,20 @@
         </div>
     </section>
 
-    <footer class="bg-white border-t border-gray-200 py-10 mt-auto">
+    <footer class="bg-white border-t border-gray-200 py-10">
         <div class="container mx-auto px-6 flex flex-col md:flex-row justify-between items-center">
             <div class="text-xl font-extrabold flex items-center gap-2 text-flat-text mb-4 md:mb-0">
                 💰 K-Economy
             </div>
             <div class="flex gap-6 text-flat-text_light font-medium">
+                <a href="index.html" class="hover:text-flat-primary transition">Beranda</a>
                 <a href="docs.html" class="hover:text-flat-primary transition">Dokumentasi</a>
                 <a href="privacy.html" class="hover:text-flat-primary transition">Kebijakan Privasi</a>
                 <a href="tos.html" class="hover:text-flat-primary transition">Syarat & Ketentuan</a>
             </div>
         </div>
         <div class="container mx-auto px-6 text-center mt-6 text-sm text-gray-400 font-medium">
-            &copy; 2026 K-Economy Bot | Made with love.❤️.
+            &copy; 2026 K-Economy Bot | Made with love. ❤️
         </div>
     </footer>
 
