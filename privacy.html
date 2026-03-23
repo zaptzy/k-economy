@@ -16,7 +16,8 @@
                         flat: {
                             bg: '#F4F7F6', text: '#2C3E50', text_light: '#7F8C8D',
                             primary: '#4FA49A', primary_hover: '#3D847B',
-                            card_blue: '#D6EAF8', card_green: '#D1F2EB'
+                            card_blue: '#D6EAF8', card_green: '#D1F2EB',
+                            card_purple: '#E8DAEF', card_yellow: '#FCF3CF'
                         }
                     }
                 }
@@ -25,7 +26,7 @@
     </script>
 </head>
 <body class="bg-flat-bg text-flat-text font-sans antialiased overflow-x-hidden selection:bg-flat-primary selection:text-white flex flex-col min-h-screen">
-
+    
     <nav class="container mx-auto px-6 py-5 flex justify-between items-center relative z-50 bg-flat-bg/80 backdrop-blur-md sticky top-0 border-b border-gray-200/50">
         <a href="index.html" class="text-2xl font-extrabold flex items-center gap-2 text-flat-text hover:text-flat-primary transition">
             <div class="w-10 h-10 bg-flat-card_blue rounded-full flex items-center justify-center text-xl shadow-sm border-2 border-white">💰</div>
@@ -46,7 +47,7 @@
                 🛡️ Transparansi Data
             </div>
             <h1 class="text-4xl md:text-5xl font-extrabold text-flat-text mb-4">Kebijakan Privasi</h1>
-            <p class="text-lg text-flat-text_light">Ketahui bagaimana kami mengelola, menyimpan, dan melindungi datamu saat menggunakan layanan K-Economy.</p>
+            <p class="text-lg text-flat-text_light">Pelajari bagaimana kami mengumpulkan, menggunakan, dan melindungi informasi pribadi Anda saat menggunakan layanan K-Economy.</p>
         </div>
     </header>
 
@@ -55,32 +56,39 @@
             
             <section>
                 <h2 class="text-2xl font-bold text-flat-text mb-4 flex items-center gap-3">
-                    <span class="bg-flat-card_blue w-10 h-10 flex items-center justify-center rounded-xl text-blue-600">1</span> Data yang Kami Kumpulkan
+                    <span class="bg-flat-card_blue w-10 h-10 flex items-center justify-center rounded-xl text-blue-600">1</span> Pengumpulan Informasi
                 </h2>
-                <p>Saat kamu berinteraksi dengan K-Economy, kami menyimpan beberapa data dasar agar sistem ekonomi dan RPG pet dapat berjalan, antara lain:</p>
+                <p>Dalam mengoperasikan layanan K-Economy, kami mengumpulkan dan menyimpan informasi minimum yang mutlak diperlukan untuk memastikan fungsionalitas sistem ekonomi dan <i>Role-Playing Game</i> (RPG). Informasi tersebut meliputi:</p>
                 <ul class="list-disc list-inside mt-3 space-y-2 ml-2">
-                    <li><strong>Discord User ID:</strong> Untuk mengidentifikasi profil dompet dan inventory-mu.</li>
-                    <li><strong>Data Game:</strong> Jumlah koin, daftar pet, level, equipment, dan statistik pertarungan (Win/Lose).</li>
-                    <li><strong>Server ID (Guild ID):</strong> Jika ada pengaturan spesifik yang diterapkan untuk server tempat bot berada.</li>
+                    <li><strong>Identifikasi Pengguna (Discord User ID):</strong> Digunakan sebagai kunci utama untuk mengidentifikasi profil, dompet, dan <i>inventory</i> Anda secara unik.</li>
+                    <li><strong>Data Virtual (In-Game Data):</strong> Mencakup saldo koin, daftar <i>pet</i>, level, <i>equipment</i>, status VIP, serta log transaksi historis.</li>
+                    <li><strong>Identifikasi Peladen (Guild ID):</strong> Disimpan secara situasional apabila terdapat konfigurasi spesifik pada peladen tempat bot beroperasi.</li>
                 </ul>
             </section>
 
             <section>
                 <h2 class="text-2xl font-bold text-flat-text mb-4 flex items-center gap-3">
-                    <span class="bg-flat-card_green w-10 h-10 flex items-center justify-center rounded-xl text-green-600">2</span> Penggunaan Data
+                    <span class="bg-flat-card_green w-10 h-10 flex items-center justify-center rounded-xl text-green-600">2</span> Penggunaan dan Berbagi Data
                 </h2>
-                <p>Seluruh data yang kami simpan murni digunakan untuk <strong>fitur operasional bot</strong>. Kami tidak mengumpulkan pesan obrolan (chat logs) di luar perintah bot, dan kami sama sekali <strong>tidak menjual datamu</strong> kepada pihak ketiga manapun.</p>
+                <p>Seluruh informasi yang dikumpulkan digunakan secara eksklusif untuk keperluan operasional, analisis, dan peningkatan kualitas layanan K-Economy. Kami menjamin bahwa kami <strong>tidak</strong> merekam atau membaca pesan percakapan (<i>chat logs</i>) di luar konteks eksekusi perintah (<i>commands</i>). K-Economy berkomitmen penuh untuk <strong>tidak pernah menjual, menyewakan, atau membagikan</strong> data pengguna kepada pihak ketiga atau pengiklan mana pun.</p>
             </section>
 
             <section>
                 <h2 class="text-2xl font-bold text-flat-text mb-4 flex items-center gap-3">
-                    <span class="bg-red-100 w-10 h-10 flex items-center justify-center rounded-xl text-red-600">3</span> Penghapusan Data
+                    <span class="bg-flat-card_purple w-10 h-10 flex items-center justify-center rounded-xl text-purple-600">3</span> Keamanan Data
                 </h2>
-                <p>Kamu memiliki hak penuh atas datamu. Jika kamu ingin menghapus seluruh jejak akunmu (termasuk reset pet dan koin) dari *database* K-Economy, silakan hubungi tim *Developer/Owner* kami melalui server Discord resmi.</p>
+                <p>Kami menerapkan standar keamanan teknis yang memadai untuk melindungi pangkalan data (<i>database</i>) kami dari akses, perubahan, atau penghancuran yang tidak sah. Meskipun kami berupaya keras mengamankan aset virtual Anda, harap dipahami bahwa tidak ada metode transmisi data melalui internet yang sepenuhnya kebal terhadap risiko keamanan.</p>
+            </section>
+
+            <section>
+                <h2 class="text-2xl font-bold text-flat-text mb-4 flex items-center gap-3">
+                    <span class="bg-red-100 w-10 h-10 flex items-center justify-center rounded-xl text-red-600">4</span> Retensi dan Penghapusan
+                </h2>
+                <p>Pengguna memegang kendali atas data mereka. Data Anda akan disimpan selama Anda masih aktif menggunakan K-Economy. Apabila Anda bermaksud untuk menarik persetujuan dan menghapus seluruh jejak akun Anda (termasuk penghapusan permanen atas aset koin dan <i>pet</i>) dari sistem kami, Anda dapat mengajukan permohonan dengan membuka <i>Support Ticket</i> melalui peladen Discord resmi kami.</p>
             </section>
 
             <p class="text-sm text-gray-400 mt-8 pt-8 border-t border-gray-100 text-center">
-                Terakhir diperbarui: Maret 2026. Dengan menggunakan bot K-Economy, kamu dianggap menyetujui kebijakan ini.
+                Pembaruan Terakhir: 23 Maret 2026. Penggunaan layanan K-Economy secara berkelanjutan mengindikasikan persetujuan Anda terhadap Kebijakan Privasi ini.
             </p>
         </div>
     </main>
